@@ -32,6 +32,7 @@ Open it in the [Expo app](https://expo.io) on your phone to view it. It will rel
 
 Like `npm start`, but also attempts to open your app on a connected Android device or emulator. Requires an installation of Android build tools.
 
-###Contact
+### Contact
 
-[EMAIL_ADDRESS] zshan.code@gmail.com
+zshan.code@gmail.com
+
